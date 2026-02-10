@@ -3,13 +3,13 @@
 ## Installation
 
 ```shell
-yarn add @antipodes-medical/data-seo-click
+yarn add @opentech0/data-seo-click
 ```
 
 Dans le Javascript :
 
 ```javascript
-import DataSeo from '@antipodes-medical/data-seo-click'
+import DataSeo from '@opentech0/data-seo-click'
 ```
 
 ## Utilisation
